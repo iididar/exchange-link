@@ -1,24 +1,24 @@
 {
   "telegram": {
-    "iqdPer100Usd": 167850,
-    "latestPostAt": "2026-11-30T13:18:06Z",
-    "usdRatePostAt": "2026-11-30T13:18:06Z"
+    "iqdPer100Usd": 167550,
+    "latestPostAt": "2026-12-01T08:58:38Z",
+    "usdRatePostAt": "2026-12-01T08:58:38Z"
   },
   "rudaw": {
-    "gbpUsdPer100": 129.5,
-    "eurUsdPer100": 108.0,
+    "gbpUsdPer100": 129.25,
+    "eurUsdPer100": 108.15,
     "tryPer100": 5100.0,
     "tomanPer100000Iqd": 28500000.0,
     "gold": {
-      "mithqal18k": 674936,
-      "mithqal21k": 787425,
-      "mithqal22k": 824921,
-      "mithqal24k": 899914,
-      "dubaiLira": 1143892,
+      "mithqal18k": 678955,
+      "mithqal21k": 792114,
+      "mithqal22k": 829834,
+      "mithqal24k": 905273,
+      "dubaiLira": 1150645,
       "usdRate": 153000,
-      "goldOunce": 3631.86,
-      "silverOunce": 43.0,
-      "lastUpdated": "2026-11-30T19:45:48.342Z"
+      "goldOunce": 3653.7,
+      "silverOunce": 44.19,
+      "lastUpdated": "2026-12-01T09:07:11.318Z"
     }
   }
 }
