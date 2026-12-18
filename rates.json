@@ -6,19 +6,19 @@
   },
   "rudaw": {
     "gbpUsdPer100": 126.0,
-    "eurUsdPer100": 106.6,
+    "eurUsdPer100": 106.25,
     "tryPer100": 5175.0,
     "tomanPer100000Iqd": 29000000.0,
     "gold": {
-      "mithqal18k": 677962,
-      "mithqal21k": 790956,
-      "mithqal22k": 828621,
-      "mithqal24k": 903950,
-      "dubaiLira": 1148977,
+      "mithqal18k": 678430,
+      "mithqal21k": 791501,
+      "mithqal22k": 829192,
+      "mithqal24k": 904573,
+      "dubaiLira": 1149762,
       "usdRate": 153000,
-      "goldOunce": 3648.3,
-      "silverOunce": 42.56,
-      "lastUpdated": "2026-12-18T10:46:25.507Z"
+      "goldOunce": 3650.84,
+      "silverOunce": 42.68,
+      "lastUpdated": "2026-12-18T16:30:41.513Z"
     }
   }
 }
