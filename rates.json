@@ -1,11 +1,11 @@
 {
   "telegram": {
-    "iqdPer100Usd": 168400,
-    "latestPostAt": "2026-12-25T07:16:40Z",
-    "usdRatePostAt": "2026-12-24T13:05:53Z"
+    "iqdPer100Usd": 168500,
+    "latestPostAt": "2026-12-26T09:39:32Z",
+    "usdRatePostAt": "2026-12-26T09:39:32Z"
   },
   "rudaw": {
-    "gbpUsdPer100": 126.0,
+    "gbpUsdPer100": 126.15,
     "eurUsdPer100": 106.3,
     "tryPer100": 5180.0,
     "tomanPer100000Iqd": 29250000.0,
@@ -18,7 +18,7 @@
       "usdRate": 153000,
       "goldOunce": 3637.03,
       "silverOunce": 42.58,
-      "lastUpdated": "2026-12-26T03:17:25.488Z"
+      "lastUpdated": "2026-12-26T10:18:45.002Z"
     }
   }
 }
