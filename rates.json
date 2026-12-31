@@ -10,15 +10,15 @@
     "tryPer100": 5195.0,
     "tomanPer100000Iqd": 29000000.0,
     "gold": {
-      "mithqal18k": 655571,
-      "mithqal21k": 764832,
-      "mithqal22k": 801253,
-      "mithqal24k": 874094,
-      "dubaiLira": 1111359,
+      "mithqal18k": 664114,
+      "mithqal21k": 774800,
+      "mithqal22k": 811695,
+      "mithqal24k": 885486,
+      "dubaiLira": 1125711,
       "usdRate": 153000,
-      "goldOunce": 3526.64,
-      "silverOunce": 40.45,
-      "lastUpdated": "2026-12-30T22:59:34.754Z"
+      "goldOunce": 3573.05,
+      "silverOunce": 41.8,
+      "lastUpdated": "2026-12-31T03:34:44.529Z"
     }
   }
 }
